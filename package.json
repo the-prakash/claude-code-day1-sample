@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-day1-sample",
+  "version": "1.0.0",
+  "description": "A tiny shop cart used to practise a first Claude Code session",
+  "main": "src/cart.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
